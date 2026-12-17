@@ -1,0 +1,49 @@
+name: Daily Trends Radar Update
+
+on:
+  schedule:
+    # Run daily at 09:15 Beijing Time (01:15 UTC) after main collection completes.
+    - cron: '15 1 * * *'
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: trendtide-radar-update
+  cancel-in-progress: false
+
+jobs:
+  update:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+
+      - name: Refresh README snapshot
+        env:
+          PUBLIC_SITE_URL: ${{ vars.TRENDTIDE_PUBLIC_URL }}
+          ORIGIN_FALLBACK_URL: ${{ secrets.TRENDTIDE_ORIGIN_URL }}
+          BRAND_NAME: ${{ vars.TRENDTIDE_BRAND_NAME || 'TrendTide' }}
+        run: |
+          if [ -d modules/radar ]; then cd modules/radar; fi
+          python update_radar.py
+
+      - name: Commit updated README
+        run: |
+          if [ -d modules/radar ]; then cd modules/radar; fi
+          if git diff --quiet README.md; then
+            echo "No changes to README.md"
+            exit 0
+          fi
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add README.md
+          git commit -m "chore(radar): update daily global trends snapshot"
+          git push
