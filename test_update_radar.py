@@ -64,7 +64,10 @@ class RadarTests(unittest.TestCase):
         )
         self.assertIn('# TrendTide Daily Global Trends Radar', md)
         self.assertIn('`2026-12-16` (UTC+8)', md)
-        self.assertIn('| 1 | DeepSeek Flash | 500,000+ | 1,000%+ | 2 (US, JP) | IT 与科技 |', md)
+        self.assertIn(
+            '| 1 | [DeepSeek Flash](https://www.trendtide.example/trends/global/DeepSeek%20Flash) | 500,000+ | 1,000%+ | 2 (US, JP) | IT 与科技 |',
+            md,
+        )
         self.assertNotIn('<script>', md)
         self.assertNotIn('[evil](javascript:', md)
         self.assertIn(r'\[evil\]', md)

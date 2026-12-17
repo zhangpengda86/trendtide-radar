@@ -162,7 +162,9 @@ def render_readme(
             continue
         term_raw = str(item['term']).strip()
         term_safe = sanitize_text(term_raw, max_len=100)
-        term_link = safe_public_url(item.get('url') or '', public_origin)
+        explicit_url = item.get('url')
+        default_url = f'/trends/global/{quote(term_raw, safe="")}' if not explicit_url else explicit_url
+        term_link = safe_public_url(default_url, public_origin)
         term_cell = f'[{term_safe}]({term_link})' if term_link else term_safe
         volume = sanitize_text(item.get('volume_label') or f"{int(item.get('volume', 0)):,}+", max_len=32)
         growth = sanitize_text(format_growth(item.get('growth')), max_len=24)
