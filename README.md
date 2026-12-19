@@ -1,6 +1,6 @@
 # TrendTide Daily Global Trends Radar
 
-> Updated: `2026-12-18` (UTC+8) · Active markets: **15** · Live dashboard: [https://trendtide.up.railway.app](https://trendtide.up.railway.app)
+> Updated: `2026-12-19` (UTC+8) · Active markets: **15** · Live dashboard: [https://trendtide.up.railway.app](https://trendtide.up.railway.app)
 
 Automated daily snapshot of the top global Google Trends breakout terms and featured interactive micro-tools.
 
@@ -8,16 +8,16 @@ Automated daily snapshot of the top global Google Trends breakout terms and feat
 
 | # | Term | Est. Volume | Peak Growth | Markets | Categories |
 | :-: | :--- | ---: | ---: | :--- | :--- |
-| 1 | [ตรวจหวย17ธันวาคม2569](https://trendtide.up.railway.app/trends/global/%E0%B8%95%E0%B8%A3%E0%B8%A7%E0%B8%88%E0%B8%AB%E0%B8%A7%E0%B8%A217%E0%B8%98%E0%B8%B1%E0%B8%99%E0%B8%A7%E0%B8%B2%E0%B8%84%E0%B8%A12569) | 1,000,000+ | 1,000%+ | 1 (TH) | 游戏 |
-| 2 | [england vs south africa](https://trendtide.up.railway.app/trends/global/england%20vs%20south%20africa) | 670,200+ | 1,000%+ | 5 (GB, KR, IN, AU, ZA) | 体育 |
-| 3 | [real ávila vs real madrid](https://trendtide.up.railway.app/trends/global/real%20%C3%A1vila%20vs%20real%20madrid) | 551,000+ | 1,000%+ | 12 (US, CA, GB, FR, DE…) | 体育 |
-| 4 | [49ers](https://trendtide.up.railway.app/trends/global/49ers) | 500,200+ | 1,000%+ | 2 (US, DE) | 体育 |
-| 5 | [real ávila - real madrid](https://trendtide.up.railway.app/trends/global/real%20%C3%A1vila%20-%20real%20madrid) | 307,500+ | 1,000%+ | 5 (US, MX, GB, FR, ZA) | 体育 |
-| 6 | [real ávila vs madrid](https://trendtide.up.railway.app/trends/global/real%20%C3%A1vila%20vs%20madrid) | 200,000+ | 1,000%+ | 1 (ID) | 体育 |
-| 7 | [real ávila x real madrid](https://trendtide.up.railway.app/trends/global/real%20%C3%A1vila%20x%20real%20madrid) | 200,000+ | 1,000%+ | 1 (BR) | 体育 |
-| 8 | [tiempo de mañana](https://trendtide.up.railway.app/trends/global/tiempo%20de%20ma%C3%B1ana) | 200,000+ | 50%+ | 1 (MX) | 气候 |
-| 9 | [tommy tuberville](https://trendtide.up.railway.app/trends/global/tommy%20tuberville) | 200,000+ | 1,000%+ | 1 (US) | 法律与政府, 政治 |
-| 10 | [real ávila cf – real madrid](https://trendtide.up.railway.app/trends/global/real%20%C3%A1vila%20cf%20%E2%80%93%20real%20madrid) | 162,000+ | 1,000%+ | 4 (CA, BR, FR, DE) | 体育 |
+| 1 | [indiana vs byu](https://trendtide.up.railway.app/trends/global/indiana%20vs%20byu) | 1,002,000+ | 1,000%+ | 2 (US, MX) | 体育 |
+| 2 | [cincinnati vs alabama](https://trendtide.up.railway.app/trends/global/cincinnati%20vs%20alabama) | 501,100+ | 1,000%+ | 3 (US, CA, MX) | 体育 |
+| 3 | [luigi mangione](https://trendtide.up.railway.app/trends/global/luigi%20mangione) | 244,400+ | 1,000%+ | 11 (US, CA, MX, BR, GB…) | 法律与政府 |
+| 4 | [william sheller](https://trendtide.up.railway.app/trends/global/william%20sheller) | 200,500+ | 1,000%+ | 2 (CA, FR) | 影视娱乐 |
+| 5 | [bayern – werder bremen](https://trendtide.up.railway.app/trends/global/bayern%20%E2%80%93%20werder%20bremen) | 200,000+ | 1,000%+ | 1 (DE) | 体育 |
+| 6 | [météo demain](https://trendtide.up.railway.app/trends/global/m%C3%A9t%C3%A9o%20demain) | 200,000+ | 50%+ | 1 (FR) | 气候 |
+| 7 | [méxico](https://trendtide.up.railway.app/trends/global/m%C3%A9xico) | 200,000+ | 1,000%+ | 1 (MX) | 气候 |
+| 8 | [pix](https://trendtide.up.railway.app/trends/global/pix) | 200,000+ | 700%+ | 1 (BR) | 商业财经 |
+| 9 | [tiempo de mañana](https://trendtide.up.railway.app/trends/global/tiempo%20de%20ma%C3%B1ana) | 200,000+ | 50%+ | 1 (MX) | 气候 |
+| 10 | [北海道 地震](https://trendtide.up.railway.app/trends/global/%E5%8C%97%E6%B5%B7%E9%81%93%20%E5%9C%B0%E9%9C%87) | 200,000+ | 1,000%+ | 1 (JP) | 气候 |
 
 ---
 
