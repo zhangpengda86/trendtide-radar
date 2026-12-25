@@ -1,6 +1,6 @@
 # TrendTide Daily Global Trends Radar
 
-> Updated: `2026-12-24` (UTC+8) · Active markets: **15** · Live dashboard: [https://trendtide.up.railway.app](https://trendtide.up.railway.app)
+> Updated: `2026-12-25` (UTC+8) · Active markets: **15** · Live dashboard: [https://trendtide.up.railway.app](https://trendtide.up.railway.app)
 
 Automated daily snapshot of the top global Google Trends breakout terms and featured interactive micro-tools.
 
@@ -8,25 +8,25 @@ Automated daily snapshot of the top global Google Trends breakout terms and feat
 
 | # | Term | Est. Volume | Peak Growth | Markets | Categories |
 | :-: | :--- | ---: | ---: | :--- | :--- |
-| 1 | [christmas eve weather forecast](https://trendtide.up.railway.app/trends/global/christmas%20eve%20weather%20forecast) | 500,000+ | 200%+ | 1 (US) | 气候 |
-| 2 | [al-ahli vs al-nassr](https://trendtide.up.railway.app/trends/global/al-ahli%20vs%20al-nassr) | 433,000+ | 1,000%+ | 9 (US, CA, GB, JP, KR…) | 体育 |
-| 3 | [al-ahli saudi vs al-nassr](https://trendtide.up.railway.app/trends/global/al-ahli%20saudi%20vs%20al-nassr) | 200,100+ | 1,000%+ | 2 (KR, ID) | 其他, 体育 |
-| 4 | [al-ahli saudi x al-nassr](https://trendtide.up.railway.app/trends/global/al-ahli%20saudi%20x%20al-nassr) | 200,000+ | 1,000%+ | 1 (BR) | 体育 |
-| 5 | [klasemen persib bandung vs bhayangkara fc](https://trendtide.up.railway.app/trends/global/klasemen%20persib%20bandung%20vs%20bhayangkara%20fc) | 200,000+ | 1,000%+ | 1 (ID) | 体育 |
-| 6 | [椎骨動脈解離](https://trendtide.up.railway.app/trends/global/%E6%A4%8E%E9%AA%A8%E5%8B%95%E8%84%88%E8%A7%A3%E9%9B%A2) | 200,000+ | 1,000%+ | 1 (JP) | 影视娱乐 |
-| 7 | [金曜ロードショー](https://trendtide.up.railway.app/trends/global/%E9%87%91%E6%9B%9C%E3%83%AD%E3%83%BC%E3%83%89%E3%82%B7%E3%83%A7%E3%83%BC) | 200,000+ | 1,000%+ | 1 (JP) | 影视娱乐 |
-| 8 | [the further mis-adventures of cliff booth](https://trendtide.up.railway.app/trends/global/the%20further%20mis-adventures%20of%20cliff%20booth) | 110,000+ | 600%+ | 2 (US, IN) | 影视娱乐 |
-| 9 | [nuggets vs lakers](https://trendtide.up.railway.app/trends/global/nuggets%20vs%20lakers) | 105,000+ | 1,000%+ | 2 (US, CA) | 体育 |
-| 10 | [king movie review](https://trendtide.up.railway.app/trends/global/king%20movie%20review) | 102,000+ | 1,000%+ | 2 (US, IN) | 影视娱乐 |
+| 1 | [india vs sri lanka](https://trendtide.up.railway.app/trends/global/india%20vs%20sri%20lanka) | 1,067,100+ | 1,000%+ | 11 (US, GB, FR, DE, JP…) | 体育 |
+| 2 | [texans](https://trendtide.up.railway.app/trends/global/texans) | 505,000+ | 1,000%+ | 2 (US, CA) | 体育 |
+| 3 | [christmas](https://trendtide.up.railway.app/trends/global/christmas) | 503,000+ | 200%+ | 3 (US, GB, FR) | 兴趣休闲, 气候 |
+| 4 | [india national cricket team vs sri lanka national cricket team](https://trendtide.up.railway.app/trends/global/india%20national%20cricket%20team%20vs%20sri%20lanka%20national%20cricket%20team) | 502,000+ | 1,000%+ | 2 (CA, IN) | 体育 |
+| 5 | [what stores are open on christmas day](https://trendtide.up.railway.app/trends/global/what%20stores%20are%20open%20on%20christmas%20day) | 500,000+ | 1,000%+ | 1 (US) | 兴趣休闲 |
+| 6 | [jake paul knocked out](https://trendtide.up.railway.app/trends/global/jake%20paul%20knocked%20out) | 205,000+ | 1,000%+ | 2 (US, AU) | 体育 |
+| 7 | [날씨](https://trendtide.up.railway.app/trends/global/%EB%82%A0%EC%94%A8) | 201,600+ | 100%+ | 4 (US, CA, KR, AU) | 其他 |
+| 8 | [texans vs philadelphia eagles](https://trendtide.up.railway.app/trends/global/texans%20vs%20philadelphia%20eagles) | 201,000+ | 1,000%+ | 2 (US, CA) | 其他, 体育 |
+| 9 | [gauteng thunderstorms christmas forecast](https://trendtide.up.railway.app/trends/global/gauteng%20thunderstorms%20christmas%20forecast) | 200,000+ | 1,000%+ | 1 (ZA) | 气候 |
+| 10 | [where is santa](https://trendtide.up.railway.app/trends/global/where%20is%20santa) | 200,000+ | 1,000%+ | 1 (US) | 兴趣休闲 |
 
 ## Featured Interactive Micro-Tools
 
+- [Warriors Stake Valuation Checker](https://trendtide.up.railway.app/tools/warriors) — A deterministic offline calculator that back-solves the implied total valuation from a reported sale price and ownership stake, and sanity-…
+- [SASSA Grant Payday Planner 2027 — Offline Date Worksheet](https://trendtide.up.railway.app/tools/sassa-grant-payment-dates-2027) — An offline, deterministic planner that turns a user-supplied 2027 SASSA grant payment date table into a matched payday, weekday, lead-time…
+- [Math Model Fit Assessor — Deterministic Go/No-Go Evaluator](https://trendtide.up.railway.app/tools/anthropic-claude-opus-5-6) — Offline rule-based assessor that maps your task category and quality constraints to a deterministic use\_model / use\_model\_with\_verification…
+- [Estimateur d'impôt sur le revenu (barème personnalisable)](https://trendtide.up.railway.app/tools/imp-t) — Estimez rapidement votre impôt sur le revenu français à partir d'un revenu imposable par part, d'un nombre de parts et d'un barème progress…
 - [เครื่องคำนวณค่าน้ำมันและเปรียบเทียบราคาเชื้อเพลิง](https://trendtide.up.railway.app/tools/tool-dd0f196ee2) — คำนวณค่าน้ำมันจากจำนวนลิตรหรือระยะทาง เปรียบเทียบค่าใช้จ่ายระหว่างน้ำมัน 2 ชนิด และดูปริมาณน้ำมันที่เติมได้จากงบที่กำหนด ทั้งหมดคำนวณออฟไลน…
 - [Diesel Fuel Cost Calculator (PH)](https://trendtide.up.railway.app/tools/diesel-fuel-prices) — Offline calculator that converts your own pump price, distance, and km/L into diesel fuel cost, with round-trip and monthly projections.
-- [추종매매 지연공개·손익 점검 계산기](https://trendtide.up.railway.app/tools/tool-aa2106d8ab) — MTS 타인 매매내역 공개 시점·지연과 내 거래값을 입력해 예상 거래비용, 손익분기, 참고가 대비 괴리, 위험 체크리스트를 오프라인으로 계산합니다. 투자권유·수익 보장이 아니며 최신 규정은 사용자가 직접 확인해야 합니다.
-- [Offline Gold Price Calculator & Converter](https://trendtide.up.railway.app/tools/gold-price) — Deterministic offline gold value calculator and weight converter using user-supplied prices and fixed mass constants.
-- [Offline Split Payment Calculator (BRL)](https://trendtide.up.railway.app/tools/split-payment) — Deterministic offline splitter for a BRL total across N people with optional weights, exact cent allocation, residual reporting, and sanity…
-- [UK Energy Cost Comparator (Offline Calculator)](https://trendtide.up.railway.app/tools/energy) — Deterministic offline calculator comparing variable price-cap-style rates against an optional fixed tariff using your own consumption, unit…
 
 ---
 
